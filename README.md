@@ -1,5 +1,5 @@
 # Continuous Quality Pipeline
-Gabriel Santa Rosa · Applied AI Portfolio · Fase 11
+Gabriel Santa Rosa · Applied AI Portfolio
 
 [Dashboard / Painel](https://gsasr.github.io/continuous-quality-pipeline/) · [GitHub Actions](https://github.com/gsasr/continuous-quality-pipeline/actions)
 
