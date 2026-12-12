@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "id": "hr-onboarding-agent",
+      "name": "HR Onboarding Agent",
+      "url": "https://gsasr.github.io/hr-onboarding-agent/",
+      "repository": "https://github.com/gsasr/hr-onboarding-agent",
+      "marker": "Onboarding Lab",
+      "assets": [
+        "https://gsasr.github.io/hr-onboarding-agent/web/styles.css",
+        "https://gsasr.github.io/hr-onboarding-agent/web/app.js"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/hr-onboarding-agent/blob/main/docs/ARCHITECTURE.md",
+      "purpose": "Estruturar o onboarding com revisão humana.",
+      "technologies": "JavaScript · Python · CrewAI",
+      "inference": "Demo determinística; CrewAI separado",
+      "tests": "Testes Node/Python publicados; integração CrewAI exige dependência local.",
+      "limitations": "Não executa CrewAI ao verificar a demo.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "dio-lab-nora-nr1",
+      "name": "Nora · DIO Lab NR-1",
+      "url": "https://gsasr.github.io/dio-lab-nora-nr1/",
+      "repository": "https://github.com/gsasr/dio-lab-nora-nr1",
+      "marker": "Nora",
+      "assets": [
+        "https://gsasr.github.io/dio-lab-nora-nr1/web/styles.css",
+        "https://gsasr.github.io/dio-lab-nora-nr1/web/ui.mjs"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/dio-lab-nora-nr1/blob/main/docs/06-avaliacao-fase-2.md",
+      "purpose": "Consulta educacional a fontes públicas de NR-1.",
+      "technologies": "JavaScript · Python · recuperação de fontes",
+      "inference": "Demo com recuperação determinística; ensaios locais distintos",
+      "tests": "Cenários e verificações web documentados.",
+      "limitations": "Não valida conformidade, legislação atual ou qualidade jurídica de um modelo.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "voice-intake-lab",
+      "name": "Voice Intake Lab",
+      "url": "https://gsasr.github.io/voice-intake-lab/",
+      "repository": "https://github.com/gsasr/voice-intake-lab",
+      "marker": "Voice Intake Lab",
+      "assets": [
+        "https://gsasr.github.io/voice-intake-lab/web/styles.css",
+        "https://gsasr.github.io/voice-intake-lab/web/app.mjs"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/voice-intake-lab/blob/main/docs/avaliacao.md",
+      "purpose": "Transformar áudio em registro sujeito a revisão.",
+      "technologies": "JavaScript · Python · processamento de áudio",
+      "inference": "Demo com fluxo próprio; áudio e extração reais dependem do modo documentado",
+      "tests": "Testes Node/Python no projeto.",
+      "limitations": "O monitor não solicita microfone nem envia áudio.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "people-analytics-ai-copilot",
+      "name": "People Analytics AI Copilot",
+      "url": "https://gsasr.github.io/people-analytics-ai-copilot/",
+      "repository": "https://github.com/gsasr/people-analytics-ai-copilot",
+      "marker": "People Analytics AI Copilot",
+      "assets": [
+        "https://gsasr.github.io/people-analytics-ai-copilot/style.css",
+        "https://gsasr.github.io/people-analytics-ai-copilot/app.mjs"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/people-analytics-ai-copilot/blob/main/docs/evaluation.md",
+      "purpose": "Investigar indicadores agregados de pessoas e negócio.",
+      "technologies": "JavaScript · Python · análise de dados",
+      "inference": "Cálculos determinísticos; modelo local opcional para intenção, não números",
+      "tests": "Relatório técnico e testes publicados.",
+      "limitations": "Não reexecuta o modelo local nem valida efeitos causais.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "workforce-planning-forecasting-lab",
+      "name": "Workforce Planning & Forecasting Lab",
+      "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/",
+      "repository": "https://github.com/gsasr/workforce-planning-forecasting-lab",
+      "marker": "Forecasting Lab",
+      "assets": [
+        "https://gsasr.github.io/workforce-planning-forecasting-lab/style.css",
+        "https://gsasr.github.io/workforce-planning-forecasting-lab/app.mjs",
+        "https://gsasr.github.io/workforce-planning-forecasting-lab/lab.json"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/workforce-planning-forecasting-lab/blob/main/docs/validacao.md",
+      "purpose": "Dimensionar capacidade e comparar previsões com incerteza.",
+      "technologies": "Python · JavaScript · séries temporais",
+      "inference": "Previsão estatística reproduzível, não LLM",
+      "tests": "Testes automatizados e protocolo temporal publicados.",
+      "limitations": "O monitor não retreina o modelo nem comprova previsões reais.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "hr-workflow-automation-lab",
+      "name": "HR Workflow Automation Lab",
+      "url": "https://gsasr.github.io/hr-workflow-automation-lab/",
+      "repository": "https://github.com/gsasr/hr-workflow-automation-lab",
+      "marker": "HR Workflow Automation Lab",
+      "assets": [
+        "https://gsasr.github.io/hr-workflow-automation-lab/styles.css",
+        "https://gsasr.github.io/hr-workflow-automation-lab/app.mjs"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/hr-workflow-automation-lab/blob/main/docs/evaluation.md",
+      "purpose": "Testar orquestração de operações de RH e recuperação de falhas.",
+      "technologies": "n8n · Python · SQLite · JavaScript",
+      "inference": "Regras explícitas; demo simula o fluxo",
+      "tests": "Relatório de cenários e execuções n8n.",
+      "limitations": "O monitor não executa o n8n local nem cria solicitações.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "structured-interview-intelligence-lab",
+      "name": "Structured Interview Intelligence Lab",
+      "url": "https://gsasr.github.io/structured-interview-intelligence-lab/",
+      "repository": "https://github.com/gsasr/structured-interview-intelligence-lab",
+      "marker": "Structured Interview Intelligence Lab",
+      "assets": [
+        "https://gsasr.github.io/structured-interview-intelligence-lab/styles.css",
+        "https://gsasr.github.io/structured-interview-intelligence-lab/app.js"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/structured-interview-intelligence-lab/blob/main/docs/evaluation.md",
+      "purpose": "Revisar consistência e evidência no processo de entrevista.",
+      "technologies": "JavaScript · Python · Ollama/Qwen local",
+      "inference": "Demo determinística; avaliação histórica do Qwen em CLI",
+      "tests": "Testes e comparação em oito casos fictícios.",
+      "limitations": "Não reexecuta o modelo nem avalia pessoas.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "human-capital-business-simulator",
+      "name": "Human Capital Business Simulator",
+      "url": "https://gsasr.github.io/human-capital-business-simulator/",
+      "repository": "https://github.com/gsasr/human-capital-business-simulator",
+      "marker": "Human Capital Business Simulator",
+      "assets": [],
+      "links": [],
+      "documentation": "https://github.com/gsasr/human-capital-business-simulator/blob/main/README.md",
+      "purpose": "Comparar decisões de pessoas, capacidade e margem.",
+      "technologies": "JavaScript · Node.js",
+      "inference": "Simulação determinística, sem IA generativa",
+      "tests": "Dez testes de equações, identidades e limites.",
+      "limitations": "Não representa dados de clientes ou previsão financeira real.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "digital-presence-audit-agent",
+      "name": "Digital Presence Audit Agent",
+      "url": "https://gsasr.github.io/digital-presence-audit-agent/",
+      "repository": "https://github.com/gsasr/digital-presence-audit-agent",
+      "marker": "Digital Presence Audit Agent",
+      "assets": [
+        "https://gsasr.github.io/digital-presence-audit-agent/fixture-b2b.txt"
+      ],
+      "links": [],
+      "documentation": "https://github.com/gsasr/digital-presence-audit-agent/blob/main/README.md",
+      "purpose": "Transformar sinais de páginas em um diagnóstico rastreável.",
+      "technologies": "Python · JavaScript · Naive Bayes",
+      "inference": "Regras técnicas; classificador CTA local, demo pré-calculada",
+      "tests": "Dezessete testes e um conjunto de 18 frases sintéticas.",
+      "limitations": "Não consulta buscadores nem mede rankings ou citações em IAs.",
+      "maintainer": "Gabriel Santa Rosa"
+    },
+    {
+      "id": "vitrine",
+      "name": "Vitrine Central",
+      "url": "https://gsasr.github.io/",
+      "repository": "https://github.com/gsasr/gsasr.github.io",
+      "marker": "Gabriel Santa Rosa",
+      "assets": [
+        "https://gsasr.github.io/style.css"
+      ],
+      "links": [
+        "https://gsasr.github.io/en/"
+      ],
+      "documentation": "https://github.com/gsasr/gsasr.github.io/blob/main/docs/validation.md",
+      "purpose": "Apresentar o portfólio bilíngue e suas evidências.",
+      "technologies": "Python · HTML · CSS · GitHub Actions",
+      "inference": "Site estático, sem inferência",
+      "tests": "Build, testes de navegação interna, links e navegador.",
+      "limitations": "Acompanha as duas entradas; não faz auditoria de LinkedIn/ValoraLab.",
+      "maintainer": "Gabriel Santa Rosa"
+    }
+  ],
+  "historical_evaluations": [
+    {
+      "project_id": "structured-interview-intelligence-lab",
+      "date": "2026-12-12",
+      "source_url": "https://github.com/gsasr/structured-interview-intelligence-lab/blob/main/docs/evaluation.md",
+      "model": "Qwen2.5 1.5B · Ollama 0.30.11",
+      "dataset": "8 cenários sintéticos / 8 synthetic cases",
+      "baseline": "Regras 13/13",
+      "metric": "Referências literais válidas / valid literal references",
+      "value": "6/14",
+      "limitations": "Registro publicado; não reexecutado. Contagens de referências têm denominadores diferentes; não é validação de candidatos."
+    },
+    {
+      "project_id": "digital-presence-audit-agent",
+      "date": "2026-12-12",
+      "source_url": "https://github.com/gsasr/digital-presence-audit-agent/blob/main/model-results.json",
+      "model": "Naive Bayes multinomial · classificador local versionado",
+      "dataset": "18 frases de CTA sintéticas / 18 synthetic CTA phrases",
+      "baseline": "Regras / rules: 12/18",
+      "metric": "Rótulos corretos / correct labels",
+      "value": "17/18",
+      "latency_us": 5.65,
+      "errors": "“Veja detalhes” tratado como evidência / treated as evidence.",
+      "limitations": "Medição histórica, de amostra pequena. Latência local registrada no arquivo, não latência de produção."
+    }
+  ]
+}

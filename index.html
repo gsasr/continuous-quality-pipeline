@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Painel de verificação e evidências do portfólio de IA aplicada de Gabriel Santa Rosa.">
+<meta name="referrer" content="no-referrer">
+<title>Continuous Quality Pipeline · Gabriel Santa Rosa</title>
+<style>
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172b33;background:#f2f6f4;line-height:1.5;font-size:16px;--navy:#092b32;--ink:#172b33;--muted:#435d64;--paper:#fff;--line:#cbdad8;--green:#006854;--teal:#e0f2e9;--lime:#e1f5af;--warn:#863629;--warn-bg:#f9e7e3;--gold:#704b0c;--gold-bg:#f8efd7;--neutral:#425863;--neutral-bg:#e5edef;--outline:#09779b}*{box-sizing:border-box}body{margin:0}button,select,input{font:inherit;color:inherit}button,a,input,select,summary{-webkit-tap-highlight-color:transparent}button,select,input{min-height:44px}button,summary{cursor:pointer}button{background:#fff;border:1px solid #799a95;border-radius:.55rem;padding:.45rem .7rem;font-weight:700}a{color:var(--green);text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--outline);outline-offset:3px}[hidden]{display:none!important}.wrap{width:min(calc(100% - 2rem),1120px);margin:auto}.skip{position:absolute;left:.6rem;top:-100px;z-index:5;padding:.65rem;background:#fff}.skip:focus{top:.55rem}header{background:var(--navy);color:#fff}.brandbar{border-bottom:1px solid #51787a;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}.brand{font-size:.91rem;font-weight:650}.brandbar button{background:#143f45;border-color:#7faaa5;color:#fff;min-width:58px}.hero{padding:clamp(1.7rem,4vw,3.15rem) 0 2rem}.eyebrow{text-transform:uppercase;color:var(--lime);letter-spacing:.13em;font-size:.82rem;font-weight:760}h1{font-size:clamp(2.25rem,6.5vw,4.9rem);line-height:1.01;letter-spacing:-.06em;margin:.5rem 0 .8rem;overflow-wrap:anywhere}.hero p{max-width:48rem;color:#dcebe7;font-size:1.06rem}.hero .stamp{margin-top:.9rem}.hero .stamp span{display:inline-block;padding:.15rem .58rem;border:1px solid #789591;border-radius:1rem;color:#f0f6ef;font-size:.78rem}.nav{position:relative;background:#e5efea;border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:.4rem 1.2rem;flex-wrap:wrap;padding:.55rem 0}.nav a{font-size:.89rem;font-weight:700;text-decoration:none}.nav a:hover{text-decoration:underline}main{padding:1rem 0 2rem}.panel{background:var(--paper);border:1px solid var(--line);border-radius:1rem;padding:clamp(.85rem,1.8vw,1.3rem);margin:0 0 1rem;min-width:0;scroll-margin-top:.45rem}.panel h2{font-size:1.42rem;letter-spacing:-.027em;line-height:1.2;margin:0 0 .4rem}.panel h3{font-size:1.07rem;line-height:1.35;margin:.2rem 0}.lead,.muted,.small{color:var(--muted)}.small{font-size:.88rem}.lead{margin:.38rem 0 .72rem}.live-head{display:grid;grid-template-columns:1fr minmax(205px,.43fr);gap:1rem;align-items:start}.selector label,.filter label{font-weight:700;font-size:.88rem;display:block;margin-bottom:.25rem}select,input{border:1px solid #789492;border-radius:.55rem;background:white;padding:.43rem .56rem;width:100%;min-width:0}select[disabled]{opacity:.66}.stamp{display:flex;flex-wrap:wrap;align-items:center;gap:.38rem .75rem;margin:.55rem 0}.stamp a,.stamp time,.stamp span{font-size:.88rem}.status-grid{margin:.85rem 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.56rem}.stat{border:1px solid #d4e1de;background:#f5f8f7;border-radius:.65rem;padding:.52rem .65rem;overflow-wrap:anywhere}.stat b{display:block;font-size:1.5rem;line-height:1.25}.stat span{font-size:.86rem;color:var(--muted)}.stat.pass{background:var(--teal);border-color:#b6dacf}.stat.fail{background:var(--warn-bg);border-color:#e9c5bb}.hint{background:#eaf2ee;border-left:4px solid #4f8475;padding:.55rem .75rem;border-radius:0 .5rem .5rem 0}.hint.warn{border-color:#a9662b;background:var(--gold-bg);color:var(--gold)}.notice{display:block;margin:.6rem 0;overflow-wrap:anywhere}.notice:empty{display:none}.chips{display:flex;flex-wrap:wrap;gap:.38rem}.chip{display:inline-block;border-radius:1rem;padding:.12rem .53rem;font-size:.8rem;font-weight:720;line-height:1.45;background:var(--neutral-bg);color:var(--neutral);overflow-wrap:anywhere}.chip.pass{background:var(--teal);color:#175b42}.chip.fail,.chip.high{background:var(--warn-bg);color:var(--warn)}.chip.unavailable,.chip.medium{background:var(--gold-bg);color:var(--gold)}.chip.not_run,.chip.low{background:var(--neutral-bg);color:var(--neutral)}.chip.historical{background:#ebe6f6;color:#513971}.regression-list{list-style:none;padding:0;margin:.55rem 0 0}.regression-list li{border-top:1px solid var(--line);padding:.62rem 0}.rowtop{display:flex;align-items:baseline;gap:.42rem .65rem;flex-wrap:wrap;justify-content:space-between}.regression-list p,.checks p{margin:.25rem 0;white-space:pre-line;overflow-wrap:anywhere}.filter{display:grid;grid-template-columns:minmax(0,1fr) minmax(155px,.46fr);gap:.65rem;align-items:end;margin:.8rem 0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.72rem;margin:.55rem 0 .1rem}.card{border:1px solid var(--line);background:#fbfcfb;border-radius:.7rem;padding:.64rem .74rem;min-width:0;overflow-wrap:anywhere}.card .rowtop{align-items:flex-start}.card p{margin:.35rem 0 .5rem}.card details{border-top:1px solid var(--line);margin-top:.48rem;padding:.38rem 0 0}.card summary,details.panel>summary{font-weight:730}.card dl,.record dl{margin:.45rem 0;display:grid;grid-template-columns:minmax(6.35rem,.42fr) minmax(0,1fr);gap:.25rem .4rem;font-size:.89rem}.card dt,.record dt{font-weight:650;color:var(--muted)}.card dd,.record dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}.actions{display:flex;flex-wrap:wrap;gap:.35rem .75rem;margin:.5rem 0}.actions a{font-size:.88rem;font-weight:700;overflow-wrap:anywhere}.checks{margin:.48rem 0 0;padding:0;list-style:none}.checks li{border-bottom:1px solid var(--line);padding:.47rem 0}.checks li:last-child{border:0}.checks .rowtop{justify-content:flex-start;gap:.32rem}.checks ul{padding-left:1.15rem;margin:.3rem 0}.checks ul li{border:0;padding:.18rem 0}.checks a{font-size:.84rem;overflow-wrap:anywhere}.record{border-top:1px solid var(--line);margin:.45rem 0;padding:.48rem 0;overflow-wrap:anywhere}.record:last-child{padding-bottom:0}.record .rowtop{justify-content:flex-start}.timeline{overflow:auto;margin:.6rem 0;max-width:100%}table{border-collapse:collapse;width:100%;min-width:455px;font-size:.9rem}th,td{text-align:left;padding:.45rem;border-bottom:1px solid var(--line);white-space:nowrap}thead{background:#eaf2ee}tr.active{background:#f0f8ef}footer{border-top:1px solid var(--line);padding:1rem 0 1.6rem;color:var(--muted);font-size:.86rem}.sr-only{position:absolute;height:1px;width:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}@media(max-width:690px){.live-head,.cards{grid-template-columns:minmax(0,1fr)}.hero{padding-bottom:1.4rem}.status-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:390px){.wrap{width:calc(100% - 1rem)}.filter{grid-template-columns:minmax(0,1fr)}.nav .wrap{gap:.25rem .75rem}.card dl,.record dl{grid-template-columns:minmax(5.5rem,.45fr) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Pular para o conteúdo</a>
+<header><div class="wrap">
+<div class="brandbar"><span class="brand">Gabriel Santa Rosa · Applied AI Portfolio</span><button type="button" id="language" aria-label="English">EN</button></div>
+<div class="hero"><div class="eyebrow" data-t="phase">Laboratório autoral · Fase 11</div><h1>Continuous Quality<br>Pipeline</h1><p data-t="intro"></p><div class="stamp"><span data-t="heroBadge"></span></div></div>
+</div></header>
+<nav class="nav" aria-label="Seções" id="nav"><div class="wrap"><a href="#run" data-t="runTitle"></a><a href="#regressions" data-t="regTitle"></a><a href="#projects" data-t="projectsTitle"></a><a href="#ai" data-t="aiTitle"></a></div></nav>
+<main id="main" class="wrap">
+<noscript><p class="hint">Ative o JavaScript para consultar o painel. Enable JavaScript to view the dashboard.</p></noscript>
+<section class="panel" id="run" aria-labelledby="run-heading">
+  <div class="live-head">
+    <div><h2 id="run-heading" data-t="runTitle"></h2><p class="lead" data-t="runIntro"></p><div class="stamp" id="run-meta"></div></div>
+    <div class="selector"><label for="run-select" data-t="chooseRun"></label><select id="run-select" disabled></select></div>
+  </div>
+  <div id="load-status" class="notice hint" role="status"></div>
+  <div class="status-grid" id="counts" aria-label="Projetos por estado" hidden></div>
+  <details id="timeline-box" hidden><summary data-t="history"></summary><div id="timeline" class="timeline" role="region" tabindex="0"></div></details>
+</section>
+<section class="panel" id="regressions" aria-labelledby="regressions-heading">
+  <h2 id="regressions-heading" data-t="regTitle"></h2><p class="lead" data-t="regIntro"></p>
+  <p class="hint" id="reg-empty" role="status"></p><ul class="regression-list" id="reg-list"></ul>
+</section>
+<section class="panel" id="projects" aria-labelledby="projects-heading">
+  <h2 id="projects-heading" data-t="projectsTitle"></h2><p class="lead" data-t="projectsIntro"></p>
+  <div class="filter">
+    <div><label for="project-search" data-t="search"></label><input type="search" id="project-search"></div>
+    <div><label for="status-filter" data-t="filter"></label><select id="status-filter"></select></div>
+  </div>
+  <p class="small" id="visible-count" role="status"></p><div class="cards" id="project-list"></div>
+</section>
+<section class="panel" id="ai" aria-labelledby="ai-heading">
+  <h2 id="ai-heading" data-t="aiTitle"></h2><p class="hint" data-t="aiHelp"></p>
+  <p class="muted" id="ai-empty"></p><div id="ai-list"></div>
+</section>
+<details class="panel" id="method"><summary data-t="methodTitle"></summary><p class="lead" data-t="methodIntro"></p><div id="method-body"></div></details>
+</main>
+<footer class="wrap" data-t="footer"></footer>
+<script>
+'use strict';
+const WORDS={
+ pt:{skip:'Pular para o conteúdo',phase:'Laboratório autoral · Fase 11',intro:'Qual demo ainda funciona? O que regrediu? Confira o último resultado comprovável de cada projeto e abra a evidência por trás do status.',heroBadge:'Somente relatórios publicados · Sem inferência ao vivo',nav:'Seções do painel',runTitle:'Execução e histórico',runIntro:'Os dados abaixo vêm das verificações registradas. Abrir esta página não inicia uma nova execução.',chooseRun:'Escolher execução',countsTitle:'Projetos por estado',history:'Histórico de execuções',regTitle:'Regressões a revisar',regIntro:'Mudanças registradas pelo pipeline, da maior para a menor gravidade. Um estado desconhecido nunca é tratado como aprovado.',projectsTitle:'Projetos monitorados',projectsIntro:'Consulte checks, documentação, limitações e links de evidência. Resultados de infraestrutura e qualidade de IA são tratados separadamente.',search:'Buscar por projeto',filter:'Filtrar por status',aiTitle:'Avaliações históricas de IA',aiHelp:'Registros de avaliações anteriores, não testes do pipeline atual. O painel não executa modelos, não mede nova acurácia e não compara métricas de conjuntos diferentes.',methodTitle:'Como ler este painel',methodIntro:'Uma execução publicada é a unidade de evidência. Não há dados demonstrativos quando uma coleta não está disponível.',footer:'Gabriel Santa Rosa · Portfólio pessoal · Painel de evidências públicas, sem dados de clientes.',loading:'Carregando registros publicados…',noReport:'Nenhuma execução válida está disponível. O catálogo, se carregado, não representa uma verificação atual.',noLatest:'A última execução não está disponível. Exibindo uma execução anterior registrada.',noHistory:'Histórico não disponível.',noCatalog:'Catálogo indisponível; informações descritivas podem faltar.',latest:'Mais recente',run:'Execução',runLink:'Ver execução e logs',selectedHistory:'Execução anterior',noSelection:'Nenhuma execução publicada',date:'Data',entry:'Registro',source:'Evidência',regMissing:'Sem dados de regressão para esta execução.',noReg:'Nenhuma regressão registrada nesta execução. Isso não confirma resultados de checks indisponíveis.',high:'Alta',medium:'Média',low:'Baixa',unknown:'Não classificada',all:'Todos',shown:'projetos exibidos',noMatch:'Nenhum projeto corresponde ao filtro.',noProjects:'Nenhum projeto disponível no catálogo ou no relatório.',open:'Abrir demo',repo:'Código-fonte',docs:'Documentação',details:'Ver checks e documentação',purpose:'Finalidade',technologies:'Tecnologias',inference:'Inferência',tests:'Testes documentados',limits:'Limitações',maintainer:'Responsável',noChecks:'Nenhum check registrado nesta execução.',check:'Ver evidência do check',historical:'Histórico',aiEmpty:'Nenhuma avaliação histórica documentada no catálogo.',model:'Modelo',dataset:'Conjunto avaliado',baseline:'Linha de base',metric:'Métrica',value:'Resultado registrado',pass:'Aprovado',fail:'Falhou',unavailable:'Indisponível',not_run:'Não executado',method:'Método',httpCode:'HTTP',noValue:'Não informado',noRun:'Sem execução publicada',token:'Execução registrada',whatPass:'O critério foi satisfeito pelas verificações registradas nesta execução. Não é certificação geral.',whatFail:'Pelo menos um critério não foi atendido; consulte o check e a evidência.',whatUnavailable:'O pipeline não conseguiu obter ou interpretar o dado necessário. Não equivale a falha nem a aprovação.',whatNotRun:'O check ou projeto não foi executado nesta rodada. Não equivale a resultado positivo.',attempts:'Tentativas registradas',latency:'Latência registrada',errors:'Erros registrados',snapshot:'Os horários são exibidos em UTC. Status de projeto usa o resultado explícito do pipeline e distingue ausência de observação. Resultados de checks e avaliações anteriores mantêm seus próprios métodos e datas.'},
+ en:{skip:'Skip to content',phase:'Personal lab · Phase 11',intro:'Which demos still work? What regressed? Find the latest verifiable result per project and inspect the evidence behind each status.',heroBadge:'Published reports only · No live inference',nav:'Dashboard sections',runTitle:'Run and history',runIntro:'This panel reads recorded checks. Opening it does not start a new run.',chooseRun:'Choose a run',countsTitle:'Projects by status',history:'Run history',regTitle:'Regressions to review',regIntro:'Changes recorded by the pipeline, ordered by severity. An unknown status is never treated as a pass.',projectsTitle:'Monitored projects',projectsIntro:'Browse checks, documentation, limitations and evidence links. Infrastructure checks and AI quality evidence are separate.',search:'Search projects',filter:'Filter by status',aiTitle:'Historical AI evaluations',aiHelp:'Previous evaluations, not tests run by this dashboard. It does not invoke models, estimate new accuracy or compare metrics across unlike datasets.',methodTitle:'How to read this dashboard',methodIntro:'Evidence comes from a published run. Missing observations are never replaced by samples.',footer:'Gabriel Santa Rosa · Personal portfolio · Public evidence only, no client data.',loading:'Loading published records…',noReport:'No valid run is available. Any catalog shown does not represent a current check.',noLatest:'The latest run could not be loaded. An earlier recorded run is shown.',noHistory:'Run history is unavailable.',noCatalog:'Catalog is unavailable; descriptive information may be missing.',latest:'Most recent',run:'Run',runLink:'View run and logs',selectedHistory:'Earlier run',noSelection:'No published run',date:'Date',entry:'Record',source:'Evidence',regMissing:'No regression data for this run.',noReg:'No regressions were recorded for this run. This does not confirm results for unavailable checks.',high:'High',medium:'Medium',low:'Low',unknown:'Unclassified',all:'All',shown:'projects shown',noMatch:'No project matches this filter.',noProjects:'No projects are available from the catalog or run.',open:'Open demo',repo:'Source code',docs:'Documentation',details:'View checks and documentation',purpose:'Purpose',technologies:'Technologies',inference:'Inference',tests:'Documented tests',limits:'Limitations',maintainer:'Maintainer',noChecks:'No checks were recorded in this run.',check:'View check evidence',historical:'Historical',aiEmpty:'No historical evaluations are documented in the catalog.',model:'Model',dataset:'Evaluated dataset',baseline:'Baseline',metric:'Metric',value:'Recorded result',pass:'Passed',fail:'Failed',unavailable:'Unavailable',not_run:'Not run',method:'Method',httpCode:'HTTP',noValue:'Not available',noRun:'No published run',token:'Recorded run',whatPass:'The recorded checks satisfied the criterion for this run. This is not a general certification.',whatFail:'At least one criterion was not met. Inspect the check and its evidence.',whatUnavailable:'The pipeline could not obtain or interpret the required data. This is neither failure nor approval.',whatNotRun:'The check or project did not run in this round. Do not treat it as a positive result.',attempts:'Recorded attempts',latency:'Recorded latency',errors:'Recorded errors',snapshot:'Times are shown in UTC. Project status uses the stated pipeline result and distinguishes missing observations. Checks and prior evaluations keep their own methods and dates.'}
+};
+const KINDS={
+  http:['HTTP / disponibilidade','HTTP / availability'],marker:['Marcador do conteúdo','Content marker'],asset:['Recurso de apoio','Supporting asset'],link:['Link','Link'],browser:['Navegador','Browser'],hash:['Integridade SHA-256','SHA-256 integrity'],pages:['GitHub Pages','GitHub Pages'],url:['URL','URL'],demo:['Demonstração','Demo'],github:['GitHub','GitHub'],repository:['Repositório','Repository'],repo:['Repositório','Repository'],readme:['README','README'],actions:['GitHub Actions','GitHub Actions'],ci:['Integração contínua','Continuous integration'],docs:['Documentação','Documentation'],documentation:['Documentação','Documentation'],links:['Links','Links'],metadata:['Metadados','Metadata'],smoke:['Teste rápido','Smoke test'],runtime:['Execução','Runtime'],contents:['Conteúdo','Contents'],schema:['Esquema','Schema']
+};
+const STATUSES=['pass','fail','unavailable','not_run'];
+const $=id=>document.getElementById(id);
+const state={lang:'pt',catalog:null,runs:[],current:'',status:'',query:'',latestMissing:false,historyMissing:false,loading:true};
+const t=()=>WORDS[state.lang];
+const array=x=>Array.isArray(x)?x:[];
+const dict=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+function node(tag,txt='',cls=''){const n=document.createElement(tag);n.textContent=txt;if(cls)n.className=cls;return n;}
+function normalize(s){return String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();}
+function safeURL(s){try{const u=new URL(s);return typeof s==='string'&&['https:','http:'].includes(u.protocol)&&!u.username&&!u.password?u.href:null;}catch{return null;}}
+function link(s,label){const href=safeURL(s);if(!href)return null;const a=node('a',label);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a;}
+function appendLink(e,s,label){const a=link(s,label);if(a)e.append(a);return Boolean(a);}
+function localized(v){return dict(v)?v[state.lang]??v.pt??v.en??v['pt-BR']??v:v;}
+function text(v){v=localized(v);if(v===null||v===undefined||v==='')return t().noValue;if(Array.isArray(v))return v.length?v.map(text).join(' · '):t().noValue;if(dict(v))return Object.entries(v).map(([k,x])=>kind(k)+': '+text(x)).join(' · ')||t().noValue;if(typeof v==='number')return new Intl.NumberFormat(state.lang==='pt'?'pt-BR':'en-US',{maximumFractionDigits:8}).format(v);if(typeof v==='boolean')return state.lang==='pt'?(v?'Sim':'Não'):(v?'Yes':'No');return String(v);}
+function kind(s){const k=normalize(s);return Object.hasOwn(KINDS,k)?KINDS[k][state.lang==='pt'?0:1]:String(s??'').replace(/[_-]+/g,' ');}
+function cleanStatus(s){
+  const val=normalize(s).replace(/[- ]/g,'_');
+  if(['pass','passed','approved','healthy','ok','success','aprovado'].includes(val))return 'pass';
+  if(['fail','failed','failing','failure','error','falhou'].includes(val))return 'fail';
+  if(['unavailable','unknown','unverified','blocked','indisponivel'].includes(val))return 'unavailable';
+  if(['not_run','not_executed','skipped','nao_executado'].includes(val))return 'not_run';
+  return null;
+}
+function statusFor(p){
+  if(!p)return 'not_run';
+  const explicit=cleanStatus(p.status);
+  const cs=array(p.checks).map(x=>cleanStatus(x?.status)||'unavailable');
+  // A failed or unknown check cannot be concealed by a contradictory roll-up.
+  if(cs.includes('fail')||explicit==='fail')return 'fail';
+  if(cs.includes('unavailable')||explicit==='unavailable')return 'unavailable';
+  if(cs.includes('not_run')||explicit==='not_run')return 'not_run';
+  if(cs.length&&cs.every(s=>s==='pass'))return 'pass';
+  return explicit==='pass'?'unavailable':'not_run';
+}
+function kindIdent(p){return typeof p?.id==='string'&&p.id.trim().length>0;}
+function reportValid(r){return dict(r)&&r.schema_version===1&&r.source==='live'&&typeof r.ran_at==='string'&&Number.isFinite(Date.parse(r.ran_at))&&Array.isArray(r.projects)&&r.projects.every(kindIdent)&&new Set(r.projects.map(x=>x.id)).size===r.projects.length;}
+function dateTime(raw){if(typeof raw!=='string'||!Number.isFinite(Date.parse(raw)))return text(raw);return new Intl.DateTimeFormat(state.lang==='pt'?'pt-BR':'en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'}).format(new Date(raw))+' UTC';}
+function timeEl(raw,full=true){const ok=typeof raw==='string'&&Number.isFinite(Date.parse(raw));if(!ok)return node('span',text(raw));const n=node('time',full?dateTime(raw):new Intl.DateTimeFormat(state.lang==='pt'?'pt-BR':'en-GB',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(raw)));n.dateTime=raw;return n;}
+function badge(status){return node('span',t()[status]??t().unknown,'chip '+status);}
+function opt(value,label){const e=node('option',label);e.value=value;return e;}
+function selected(){return state.runs.find(r=>r.ran_at===state.current)||null;}
+function catalogItems(){return array(state.catalog?.projects).filter(kindIdent);}
+function combined(r){
+  const checks=new Map(array(r?.projects).map(p=>[p.id,p]));
+  const list=catalogItems().map(meta=>({id:meta.id,meta,result:checks.get(meta.id)}));const seen=new Set(list.map(x=>x.id));
+  for(const p of array(r?.projects))if(!seen.has(p.id))list.push({id:p.id,meta:{name:p.name??p.id,url:p.url},result:p});
+  return list;
+}
+function counters(r){const out=Object.fromEntries(STATUSES.map(s=>[s,0]));for(const p of combined(r))out[statusFor(p.result)]++;return out;}
+function renderLanguage(){
+  const w=t();document.documentElement.lang=state.lang==='pt'?'pt-BR':'en';
+  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=w[el.dataset.t]);
+  $('language').textContent=state.lang==='pt'?'EN':'PT';$('language').setAttribute('aria-label',state.lang==='pt'?'English':'Português');
+  $('nav').setAttribute('aria-label',w.nav);$('counts').setAttribute('aria-label',w.countsTitle);$('timeline').setAttribute('aria-label',w.history);
+  $('status-filter').replaceChildren(opt('',w.all),...STATUSES.map(key=>opt(key,w[key])));$('status-filter').value=state.status;
+}
+function renderRun(r){
+  const w=t(), menu=$('run-select'), meta=$('run-meta'), counts=$('counts'), timeline=$('timeline');
+  menu.replaceChildren(...(state.runs.length?state.runs.map((x,i)=>opt(x.ran_at,(i===0?w.latest+' · ':'')+dateTime(x.ran_at))):[opt('',w.noSelection)]));
+  menu.disabled=!state.runs.length;menu.value=state.current;
+  const notices=[];
+  if(state.loading)notices.push(w.loading);else if(!r)notices.push(w.noReport);else if(state.latestMissing)notices.push(w.noLatest);
+  if(!state.loading&&state.historyMissing&&r)notices.push(w.noHistory);
+  if(!state.loading&&!state.catalog)notices.push(w.noCatalog);
+  $('load-status').textContent=notices.join(' ');$('load-status').classList.toggle('warn',!state.loading&&(!r||state.latestMissing||!state.catalog));
+  meta.replaceChildren();counts.replaceChildren();counts.hidden=!r;
+  if(r){
+    meta.append(node('span',state.runs[0]===r&&!state.latestMissing?w.token:w.selectedHistory,'chip'),timeEl(r.ran_at));
+    appendLink(meta,r.run_url,w.runLink);
+    const c=counters(r);
+    for(const k of STATUSES){const block=node('div','','stat '+k);block.append(node('b',text(c[k])),node('span',w[k]));counts.append(block);}
+  }
+  $('timeline-box').hidden=state.runs.length<2;
+  timeline.replaceChildren();
+  if(state.runs.length>=2){
+    const table=node('table'),thead=node('thead'),tbody=node('tbody'),hr=node('tr');
+    hr.append(...[w.date,...STATUSES.map(s=>w[s]),w.entry].map(v=>{const h=node('th',v);h.scope='col';return h;}));thead.append(hr);
+    for(const previous of state.runs.slice(0,20)){
+      const counts=counters(previous), row=node('tr','',previous===r?'active':'');
+      const stamp=node('th');stamp.scope='row';stamp.append(timeEl(previous.ran_at));
+      const evidence=node('td');if(!appendLink(evidence,previous.run_url,w.runLink))evidence.textContent=w.noValue;
+      row.append(stamp,...STATUSES.map(k=>node('td',text(counts[k]))),evidence);tbody.append(row);
+    }
+    table.append(thead,tbody);timeline.append(table);
+  }
+}
+function regressionSeverity(s){
+  const v=normalize(s);
+  if(['critical','critico','critica','high','alto','alta','major'].includes(v))return 'high';
+  if(['warning','medium','moderate','medio','media'].includes(v))return 'medium';
+  if(['info','low','baixo','baixa','minor'].includes(v))return 'low';return 'unknown';
+}
+function projectName(id){return text(catalogItems().find(p=>p.id===id)?.name??selected()?.projects.find(p=>p.id===id)?.name??id);}
+function renderReg(r){
+  const w=t(), list=$('reg-list'),empty=$('reg-empty');list.replaceChildren();
+  const severityOrder={high:3,medium:2,low:1,unknown:0};
+  const regs=array(r?.regressions).filter(dict).sort((a,b)=>severityOrder[regressionSeverity(b.severity)]-severityOrder[regressionSeverity(a.severity)]);
+  empty.hidden=Boolean(regs.length);empty.textContent=Array.isArray(r?.regressions)?w.noReg:w.regMissing;
+  for(const row of regs){
+    const card=node('li'),top=node('div','','rowtop'),severity=regressionSeverity(row.severity);
+    top.append(node('strong',projectName(row.project_id)),badge(severity));
+    const identified=array(r.projects).find(p=>p.id===row.project_id);
+    const check=array(identified?.checks).find(c=>c?.id===row.check_id);
+    card.append(top);
+    if(row.check_id)card.append(node('div',kind(row.check_id),'small muted'));
+    if(row.detail)card.append(node('p',text(row.detail)));
+    appendLink(card,row.url??check?.url,w.check);list.append(card);
+  }
+}
+function itemsToList(data){const dl=node('dl');for(const [label,val] of data)if(val!==null&&val!==undefined&&val!=='')dl.append(node('dt',label),node('dd',text(val)));return dl;}
+function makeCard(item,r){
+  const w=t(), p=item.meta, card=node('article','','card'),top=node('div','','rowtop'),s=statusFor(item.result);
+  top.append(node('h3',text(p.name??item.id)),r?badge(s):node('span',w.noRun,'chip unavailable'));card.append(top);
+  if(p.purpose)card.append(node('p',text(p.purpose),'small'));
+  const links=node('div','','actions');appendLink(links,p.url,w.open);appendLink(links,p.repository,w.repo);
+  if(Array.isArray(p.documentation)){for(const u of p.documentation)appendLink(links,dict(u)?u.url:u,dict(u)&&u.label?text(u.label):w.docs);}else appendLink(links,p.documentation,w.docs);
+  if(links.children.length)card.append(links);
+  const d=node('details'),summary=node('summary',w.details);
+  d.append(summary);
+  const meta=itemsToList([[w.technologies,p.technologies],[w.inference,p.inference],[w.tests,p.tests],[w.limits,p.limitations],[w.maintainer,p.maintainer]]);
+  if(meta.children.length)d.append(meta);
+  const checks=array(item.result?.checks).filter(dict);
+  if(!checks.length)d.append(node('p',r?w.noChecks:w.noRun,'small muted'));
+  else {
+    const list=node('ul','','checks');
+    for(const c of checks){
+      const li=node('li'), ct=node('div','','rowtop'), cs=cleanStatus(c.status)||'unavailable';
+      ct.append(badge(cs),node('strong',kind(c.id??c.kind)||w.check));li.append(ct);
+      if(c.kind||c.method)li.append(node('div',w.method+': '+(c.method?text(c.method):kind(c.kind)),'small muted'));
+      if(c.detail!==undefined)li.append(node('p',text(c.detail),'small'));
+      const readings=[];
+      if(Number.isFinite(c.http_status))readings.push(w.httpCode+' '+text(c.http_status));
+      if(Number.isFinite(c.latency_ms))readings.push(w.latency+': '+text(c.latency_ms)+' ms');
+      if(readings.length)li.append(node('p',readings.join(' · '),'small muted'));
+      const observed=array(c.evidence).filter(dict);
+      if(observed.length){
+        const e=node('details'),points=node('ul');e.append(node('summary',w.attempts+' ('+text(observed.length)+')'));
+        for(const attempt of observed){const status=cleanStatus(attempt.status)||'unavailable';const note=node('li','','small');note.append(badge(status),node('span',' '+[Number.isFinite(attempt.http_status)?w.httpCode+' '+text(attempt.http_status):null,Number.isFinite(attempt.latency_ms)?text(attempt.latency_ms)+' ms':null,attempt.detail&&text(attempt.detail)].filter(Boolean).join(' · ')));points.append(note);}
+        e.append(points);li.append(e);
+      }
+      appendLink(li,c.url,w.check);list.append(li);
+    }
+    d.append(list);
+  }
+  card.append(d);return card;
+}
+function renderProjects(r){
+  const w=t(), list=$('project-list'),records=combined(r),q=normalize(state.query);
+  $('status-filter').disabled=!r;
+  const selected=records.filter(p=>(!r||!state.status||statusFor(p.result)===state.status)&&(!q||normalize([p.id,text(p.meta.name),text(p.meta.purpose),text(p.meta.technologies)].join(' ')).includes(q)));
+  $('visible-count').textContent=records.length?text(selected.length)+' / '+text(records.length)+' '+w.shown+'.':'';
+  list.replaceChildren(...(selected.length?selected.map(p=>makeCard(p,r)):[node('p',records.length?w.noMatch:w.noProjects,'muted')]));
+}
+function renderAI(){
+  const w=t(), list=$('ai-list'),empty=$('ai-empty');list.replaceChildren();
+  const records=array(state.catalog?.historical_evaluations).filter(dict).sort((a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0));
+  empty.hidden=Boolean(records.length);empty.textContent=w.aiEmpty;
+  for(const a of records){
+    const record=node('article','','record'),top=node('div','','rowtop');
+    top.append(node('h3',projectName(a.project_id)),node('span',w.historical,'chip historical'),timeEl(a.date,false));
+    record.append(top,itemsToList([[w.model,a.model],[w.dataset,a.dataset],[w.baseline,a.baseline],[w.metric,a.metric],[w.value,a.value],[w.latency,Number.isFinite(a.latency_us)?text(a.latency_us)+' µs':null],[w.errors,a.errors],[w.limits,a.limitations]]));
+    appendLink(record,a.source_url,w.source);list.append(record);
+  }
+}
+function renderMethod(){const w=t(), d=node('dl');for(const [s,k] of [['pass','whatPass'],['fail','whatFail'],['unavailable','whatUnavailable'],['not_run','whatNotRun']])d.append(node('dt',w[s]),node('dd',w[k]));$('method-body').replaceChildren(d,node('p',w.snapshot,'small muted'));}
+function render(){renderLanguage();const r=selected();renderRun(r);renderReg(r);renderProjects(r);renderAI();renderMethod();}
+async function jsonFile(name){
+  if(!['catalog.json','latest.json','history.json'].includes(name))throw new Error('unknown local input');
+  const response=await fetch('./'+name,{cache:'no-cache',credentials:'omit'});
+  if(!response.ok)throw new Error(String(response.status));
+  return response.json();
+}
+async function load(){
+  const [catalog,latest,history] = await Promise.allSettled(['catalog.json','latest.json','history.json'].map(jsonFile));
+  state.catalog=catalog.status==='fulfilled'&&dict(catalog.value)&&Array.isArray(catalog.value.projects)?catalog.value:null;
+  const current=latest.status==='fulfilled'&&reportValid(latest.value)?latest.value:null;
+  const archived=history.status==='fulfilled'&&Array.isArray(history.value?.runs)?history.value.runs.filter(reportValid):[];
+  state.latestMissing=!current;
+  state.historyMissing=history.status!=='fulfilled'||!Array.isArray(history.value?.runs);
+  const unique=new Map();
+  for(const r of [...archived,...(current?[current]:[])])unique.set(r.ran_at,r);
+  state.runs=Array.from(unique.values()).sort((a,b)=>Date.parse(b.ran_at)-Date.parse(a.ran_at));
+  state.current=state.runs[0]?.ran_at??'';
+  state.loading=false; render();
+}
+$('language').addEventListener('click',()=>{state.lang=state.lang==='pt'?'en':'pt';render();});
+$('run-select').addEventListener('change',e=>{state.current=e.target.value;render();});
+$('status-filter').addEventListener('change',e=>{state.status=e.target.value;renderProjects(selected());});
+$('project-search').addEventListener('input',e=>{state.query=e.target.value;renderProjects(selected());});
+render();
+load();
+</script>
+</body>
+</html>

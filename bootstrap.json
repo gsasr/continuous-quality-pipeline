@@ -1,0 +1,1316 @@
+{
+  "runs": [
+    {
+      "schema_version": 1,
+      "source": "live",
+      "ran_at": "2026-12-12T14:07:37+00:00",
+      "run_url": null,
+      "projects": [
+        {
+          "id": "hr-onboarding-agent",
+          "name": "HR Onboarding Agent",
+          "url": "https://gsasr.github.io/hr-onboarding-agent/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/hr-onboarding-agent/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 7,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/hr-onboarding-agent/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 7,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/hr-onboarding-agent",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 3,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:fa34eca7a407",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/hr-onboarding-agent/web/styles.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:298c1cb38b9d",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/hr-onboarding-agent/web/app.js",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/hr-onboarding-agent/"
+            }
+          ]
+        },
+        {
+          "id": "dio-lab-nora-nr1",
+          "name": "Nora · DIO Lab NR-1",
+          "url": "https://gsasr.github.io/dio-lab-nora-nr1/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/dio-lab-nora-nr1/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/dio-lab-nora-nr1/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/dio-lab-nora-nr1",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:b5086fda261c",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/dio-lab-nora-nr1/web/styles.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:324130994f25",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/dio-lab-nora-nr1/web/ui.mjs",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/dio-lab-nora-nr1/"
+            }
+          ]
+        },
+        {
+          "id": "voice-intake-lab",
+          "name": "Voice Intake Lab",
+          "url": "https://gsasr.github.io/voice-intake-lab/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/voice-intake-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/voice-intake-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/voice-intake-lab",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "asset:bbab0558711b",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/voice-intake-lab/web/styles.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:84abf2ad588a",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/voice-intake-lab/web/app.mjs",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/voice-intake-lab/"
+            }
+          ]
+        },
+        {
+          "id": "people-analytics-ai-copilot",
+          "name": "People Analytics AI Copilot",
+          "url": "https://gsasr.github.io/people-analytics-ai-copilot/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/people-analytics-ai-copilot/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/people-analytics-ai-copilot/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/people-analytics-ai-copilot",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:ace8057a374e",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/people-analytics-ai-copilot/style.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:d3e5c4765cf8",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/people-analytics-ai-copilot/app.mjs",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 4,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 4
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/people-analytics-ai-copilot/"
+            }
+          ]
+        },
+        {
+          "id": "workforce-planning-forecasting-lab",
+          "name": "Workforce Planning & Forecasting Lab",
+          "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 3,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 3
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 3,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 3
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/workforce-planning-forecasting-lab",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:27663a30a04a",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/style.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:778ed2ef9c2d",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/app.mjs",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:90298f6a7bc0",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/lab.json",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/workforce-planning-forecasting-lab/"
+            }
+          ]
+        },
+        {
+          "id": "hr-workflow-automation-lab",
+          "name": "HR Workflow Automation Lab",
+          "url": "https://gsasr.github.io/hr-workflow-automation-lab/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/hr-workflow-automation-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/hr-workflow-automation-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/hr-workflow-automation-lab",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:562396c25165",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/hr-workflow-automation-lab/styles.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:fa7eee2cc765",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/hr-workflow-automation-lab/app.mjs",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/hr-workflow-automation-lab/"
+            }
+          ]
+        },
+        {
+          "id": "structured-interview-intelligence-lab",
+          "name": "Structured Interview Intelligence Lab",
+          "url": "https://gsasr.github.io/structured-interview-intelligence-lab/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/structured-interview-intelligence-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 12,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 12
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/structured-interview-intelligence-lab/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 12,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 12
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/structured-interview-intelligence-lab",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 6,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "asset:6a47810c4861",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/structured-interview-intelligence-lab/styles.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:a1b7692367ec",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/structured-interview-intelligence-lab/app.js",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/structured-interview-intelligence-lab/"
+            }
+          ]
+        },
+        {
+          "id": "human-capital-business-simulator",
+          "name": "Human Capital Business Simulator",
+          "url": "https://gsasr.github.io/human-capital-business-simulator/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/human-capital-business-simulator/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/human-capital-business-simulator/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/human-capital-business-simulator",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/human-capital-business-simulator/"
+            }
+          ]
+        },
+        {
+          "id": "digital-presence-audit-agent",
+          "name": "Digital Presence Audit Agent",
+          "url": "https://gsasr.github.io/digital-presence-audit-agent/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/digital-presence-audit-agent/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/digital-presence-audit-agent/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/digital-presence-audit-agent",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:b1666502101c",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/digital-presence-audit-agent/fixture-b2b.txt",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/digital-presence-audit-agent/"
+            }
+          ]
+        },
+        {
+          "id": "vitrine",
+          "name": "Vitrine Central",
+          "url": "https://gsasr.github.io/",
+          "status": "unavailable",
+          "checks": [
+            {
+              "id": "http",
+              "kind": "http",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "marker",
+              "kind": "marker",
+              "status": "unavailable",
+              "detail": "Page unavailable for marker verification.",
+              "url": "https://gsasr.github.io/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Page unavailable for marker verification."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "repository",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://github.com/gsasr/gsasr.github.io",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 1
+            },
+            {
+              "id": "asset:62136142c274",
+              "kind": "asset",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/style.css",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 3,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 3
+            },
+            {
+              "id": "link:83b2f5f360ca",
+              "kind": "link",
+              "status": "unavailable",
+              "detail": "Network or TLS access unavailable (gaierror).",
+              "url": "https://gsasr.github.io/en/",
+              "attempts": 2,
+              "evidence": [
+                {
+                  "http_status": null,
+                  "latency_ms": 1,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                },
+                {
+                  "http_status": null,
+                  "latency_ms": 2,
+                  "status": "unavailable",
+                  "detail": "Network or TLS access unavailable (gaierror)."
+                }
+              ],
+              "http_status": null,
+              "latency_ms": 2
+            },
+            {
+              "id": "browser",
+              "kind": "browser",
+              "status": "not_run",
+              "detail": "No valid browser verification was supplied for this project.",
+              "url": "https://gsasr.github.io/"
+            }
+          ]
+        }
+      ],
+      "regressions": [],
+      "run_note": "Execução inicial na nuvem local: a resolução DNS direta do coletor ficou indisponível; não é evidência de queda das demos. Chromium local não executado."
+    }
+  ]
+}
