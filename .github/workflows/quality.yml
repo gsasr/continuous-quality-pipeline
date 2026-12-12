@@ -1,0 +1,66 @@
+name: Validate and publish quality dashboard
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '23 13 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: quality-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m unittest discover -v
+      - run: node --check smoke.cjs
+      - run: node --test test_dashboard.cjs
+  observe:
+    if: github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install pinned browser test tooling
+        continue-on-error: true
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.56.1
+          npx --no-install playwright install --with-deps chromium
+      - name: Load the last published history
+        run: python3 publish.py prepare --remote
+      - name: Public browser smoke tests
+        continue-on-error: true
+        run: node smoke.cjs --catalog catalog.json --out browser-report.json
+      - name: Record public checks and build dashboard
+        run: |
+          python3 monitor.py --catalog catalog.json --browser browser-report.json --previous previous.json --run-url "https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --out latest.json
+          python3 publish.py assemble
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quality-evidence
+          path: dist/*.json
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: observe
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish dashboard
+        id: publish
+        uses: actions/deploy-pages@v4
