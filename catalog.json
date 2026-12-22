@@ -147,7 +147,7 @@
       "purpose": "Comparar decisões de pessoas, capacidade e margem.",
       "technologies": "JavaScript · Node.js",
       "inference": "Simulação determinística, sem IA generativa",
-      "tests": "Dez testes de equações, identidades e limites.",
+      "tests": "Doze testes de equações, limites e metas de atendimento.",
       "limitations": "Não representa dados de clientes ou previsão financeira real.",
       "maintainer": "Gabriel Santa Rosa"
     },
