@@ -107,13 +107,21 @@
         "https://gsasr.github.io/hr-workflow-automation-lab/styles.css",
         "https://gsasr.github.io/hr-workflow-automation-lab/app.mjs"
       ],
-      "links": [],
+      "links": [
+        "https://gsasr.github.io/hr-workflow-automation-lab/case.html",
+        "https://gsasr.github.io/hr-workflow-automation-lab/agents.html",
+        "https://gsasr.github.io/hr-workflow-automation-lab/governance.html",
+        "https://gsasr.github.io/hr-workflow-automation-lab/monitor.html",
+        "https://gsasr.github.io/hr-workflow-automation-lab/lifecycle.html",
+        "https://gsasr.github.io/hr-workflow-automation-lab/responsible.html",
+        "https://gsasr.github.io/hr-workflow-automation-lab/architecture.html"
+      ],
       "documentation": "https://github.com/gsasr/hr-workflow-automation-lab/blob/main/docs/evaluation.md",
       "purpose": "Testar orquestração de operações de RH e recuperação de falhas.",
       "technologies": "n8n · Python · SQLite · JavaScript",
       "inference": "Regras explícitas; demo simula o fluxo",
-      "tests": "Relatório de cenários e execuções n8n.",
-      "limitations": "O monitor não executa o n8n local nem cria solicitações.",
+      "tests": "Sete páginas internas com verificação HTTP, de estudo de caso a arquitetura. A página inicial também tem teste de navegador.",
+      "limitations": "A disponibilidade das páginas não mede acerto ou equidade. Sem execução do n8n ou de modelos.",
       "maintainer": "Gabriel Santa Rosa"
     },
     {
@@ -179,14 +187,16 @@
         "https://gsasr.github.io/style.css"
       ],
       "links": [
-        "https://gsasr.github.io/en/"
+        "https://gsasr.github.io/en/",
+        "https://gsasr.github.io/continuous-quality-pipeline/",
+        "https://gsasr.github.io/continuous-quality-pipeline/latest.json"
       ],
       "documentation": "https://github.com/gsasr/gsasr.github.io/blob/main/docs/validation.md",
       "purpose": "Apresentar o portfólio bilíngue e suas evidências.",
       "technologies": "Python · HTML · CSS · GitHub Actions",
       "inference": "Site estático, sem inferência",
       "tests": "Build, testes de navegação interna, links e navegador.",
-      "limitations": "Acompanha as duas entradas; não faz auditoria de LinkedIn/ValoraLab.",
+      "limitations": "Inclui HTTP do painel e do último relatório já publicado. A nova versão do painel é testada separadamente antes da publicação.",
       "maintainer": "Gabriel Santa Rosa"
     }
   ],
